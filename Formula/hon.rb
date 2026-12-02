@@ -1,25 +1,25 @@
 class Hon < Formula
   desc "Read manga in your terminal"
   homepage "https://github.com/OseSem/hon"
-  version "0.2.0"
+  version "0.2.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/OseSem/hon/releases/download/v0.2.0/hon-aarch64-apple-darwin.tar.xz"
-      sha256 "0c5b545875718a69435bd64372ea373e12f4df771eec5d21642c8e90c8e90395"
+      url "https://github.com/OseSem/hon/releases/download/v0.2.1/hon-aarch64-apple-darwin.tar.xz"
+      sha256 "656e1f88e88c1c35a868393b6dd6e9930cbd0421028acb21d0b3bb7b45143b40"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/OseSem/hon/releases/download/v0.2.0/hon-x86_64-apple-darwin.tar.xz"
-      sha256 "3d4438ac127a62a6b9689d35090206d72c9681515f14ec6880dfaea1e9ab1423"
+      url "https://github.com/OseSem/hon/releases/download/v0.2.1/hon-x86_64-apple-darwin.tar.xz"
+      sha256 "70284189dc0acf22154929ed001e45b8f13be7be0c55b3ee5fae72a5754d314c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/OseSem/hon/releases/download/v0.2.0/hon-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "bf510b4d3071be30f215b54a3083e6efcc1adfdfb87ab562b11e2647bc48551b"
+      url "https://github.com/OseSem/hon/releases/download/v0.2.1/hon-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "13ce667ba0802b86304bed1793a0c49499fbce4b5994483650ac4da611ff5427"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/OseSem/hon/releases/download/v0.2.0/hon-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "3326186cedae40af91c6918ed8a5339e12c26018376558d3f0d9e16984256300"
+      url "https://github.com/OseSem/hon/releases/download/v0.2.1/hon-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "30c75b10427a26a40e93633e604e9cc0ff8c5c0b7d4f339b684a188577ea62a3"
     end
   end
   license "GPL-3.0-only"
